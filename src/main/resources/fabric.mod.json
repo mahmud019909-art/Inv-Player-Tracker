@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "fx_invisible_player_detector",
+	"version": "${version}",
+	"name": "FX Invisible Player Detector",
+	"description": "Client-side overlay that highlights invisible players the server has already sent to your client: box, username, distance. Press O for settings.",
+	"authors": ["FX"],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["dev.fx.invisibledetector.FXInvisiblePlayerDetector"]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
